@@ -15,6 +15,7 @@
   "footer": {
     "funders": "JaponicusDB was established with support from the <a href='https://wellcome.org/'>Wellcome Trust</a>.</br>The <i>S. japonicus</i> community maintains JaponicusDB, led by the <a href='https://www.crick.ac.uk/'>Francis Crick Institute</a> and <a href='https://www.kcl.ac.uk/'>King's College London</a>, with contributions from <a href='https://www.pombase.org'>PomBase</a> (<a href='http://www.cam.ac.uk/'>University of Cambridge</a>).",
     "is_elixir_node": false,
+    "show_elixir_and_gbc_message": false,
     "logos": [
       {
         "url": "https://wellcome.ac.uk/",
@@ -94,7 +95,9 @@
   "pdbe_entry_url": "https://www.ebi.ac.uk/pdbe-srv/view/entry",
   "pdbe_image_url": "https://www.ebi.ac.uk/pdbe/static/entry/<<PDB_ID>>_deposited_chain_front_image-200x200.png",
   "rcsb_pdb_entry_url": "https://www.rcsb.org/structure",
+  "seq_and_features_download_url": "",
   "canto_url": "https://curation.pombase.org/japonicus",
+  "canto_documentation_url": "https://pombase.github.io/canto_tutorial/",
   "community_mailing_list": {
     "url": "https://mailman.kcl.ac.uk/mailman/listinfo/japonicus-list",
     "icon": "japonicus_email_list_icon.png",
@@ -286,8 +289,13 @@
       "download_link": true
     }
   ],
+  "gene_page_extra_links": {},
+  "feature_location_warnings": [
+  ],
   "missing_browser_images": [
   ],
+  "jbrowse2_assembly_name": "",
+  "jbrowse2_default_track_ids": [],
   "search_box_cv_names": ["fission_yeast_phenotype", "mondo"],
   "go_cv_names": ["molecular_function", "biological_process", "cellular_component"],
   "search_box_config": {
